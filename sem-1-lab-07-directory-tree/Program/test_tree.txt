@@ -1,0 +1,23 @@
+Root
+BEGIN Documents
+    BEGIN Work
+        BEGIN Reports
+        END
+        BEGIN Projects
+        END
+    END
+    BEGIN Personal
+    END
+END
+
+BEGIN Downloads
+    BEGIN Images
+    END
+    BEGIN Videos
+    END
+    BEGIN Archives
+    END
+END
+
+BEGIN Empty
+END
